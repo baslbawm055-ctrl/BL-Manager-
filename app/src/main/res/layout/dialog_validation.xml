@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="?android:colorBackground">
+
+    <!-- Header Banner -->
+    <LinearLayout
+        android:id="@+id/validation_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:background="#154CAF50"
+        android:backgroundTint="#154CAF50"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/img_validation_status"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="12dp"
+            android:src="@android:drawable/presence_online" />
+
+        <TextView
+            android:id="@+id/txt_validation_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="الـ XML سليم وجاهز للتجميع!"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#4CAF50" />
+    </LinearLayout>
+
+    <!-- Details Grid/List -->
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1"
+        android:layout_marginBottom="16dp">
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="نتيجة التحقق:"
+                android:textSize="14sp"
+                android:textColor="?android:textColorSecondary"
+                android:paddingEnd="16dp" />
+            <TextView
+                android:id="@+id/txt_val_result"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="سليم (Valid)"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="?android:textColorPrimary" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="عدد الأخطاء:"
+                android:textSize="14sp"
+                android:textColor="?android:textColorSecondary"
+                android:paddingEnd="16dp" />
+            <TextView
+                android:id="@+id/txt_val_errors"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="14sp"
+                android:textColor="?android:textColorPrimary" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="8dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="عدد التحذيرات:"
+                android:textSize="14sp"
+                android:textColor="?android:textColorSecondary"
+                android:paddingEnd="16dp" />
+            <TextView
+                android:id="@+id/txt_val_warnings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="14sp"
+                android:textColor="?android:textColorPrimary" />
+        </TableRow>
+
+        <!-- Dynamic Error Section -->
+        <TableRow android:id="@+id/row_error_type" android:layout_marginBottom="8dp" android:visibility="gone">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="نوع الخطأ:"
+                android:textSize="14sp"
+                android:textColor="?android:textColorSecondary"
+                android:paddingEnd="16dp" />
+            <TextView
+                android:id="@+id/txt_val_error_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="N/A"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#F44336" />
+        </TableRow>
+
+        <TableRow android:id="@+id/row_error_line" android:layout_marginBottom="8dp" android:visibility="gone">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="السطر والعمود:"
+                android:textSize="14sp"
+                android:textColor="?android:textColorSecondary"
+                android:paddingEnd="16dp" />
+            <TextView
+                android:id="@+id/txt_val_error_line"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="السطر: 1، العمود: 1"
+                android:textSize="14sp"
+                android:textColor="?android:textColorPrimary" />
+        </TableRow>
+    </TableLayout>
+
+    <!-- Error Reason Scroll -->
+    <LinearLayout
+        android:id="@+id/layout_error_reason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="سبب وتفاصيل الخطأ:"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="?android:textColorSecondary"
+            android:layout_marginBottom="6dp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:background="#0DFF0000"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/txt_val_error_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:typeface="monospace"
+                android:textColor="#D32F2F"
+                android:text="تفاصيل الخطأ تظهر هنا..." />
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- Dialog Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end">
+
+        <Button
+            android:id="@+id/btn_dialog_close"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="إغلاق" />
+
+        <Button
+            android:id="@+id/btn_dialog_save"
+            style="@style/Widget.MaterialComponents.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="حفظ على أي حال"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

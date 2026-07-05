@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- File/Folder Icon -->
+    <ImageView
+        android:id="@+id/img_file_icon"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="12dp"
+        android:src="@drawable/ic_folder"
+        android:contentDescription="أيقونة الملف" />
+
+    <!-- File Details Container -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_file_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="@color/textColorPrimary"
+            android:textStyle="bold"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:text="اسم الملف" />
+
+        <TextView
+            android:id="@+id/txt_file_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textSize="12sp"
+            android:textColor="@color/textColorSecondary"
+            android:text="الحجم • تاريخ التعديل" />
+    </LinearLayout>
+
+    <!-- Selection Checkbox -->
+    <ImageView
+        android:id="@+id/img_selected"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginStart="12dp"
+        android:src="@drawable/ic_radio_button_unchecked"
+        android:visibility="gone"
+        android:contentDescription="تحديد" />
+
+    <!-- Three-dot options menu -->
+    <ImageView
+        android:id="@+id/img_more_options"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="8dp"
+        android:padding="4dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:src="@drawable/ic_more_vert"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="المزيد من الخيارات" />
+
+</LinearLayout>

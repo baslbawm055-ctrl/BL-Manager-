@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_archive_search"
+        android:icon="@drawable/ic_search"
+        android:title="بحث"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="collapseActionView|ifRoom" />
+
+    <item
+        android:id="@+id/action_archive_sort"
+        android:icon="@drawable/ic_sort"
+        android:title="فرز"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_archive_select_all"
+        android:title="تحديد الكل"
+        app:showAsAction="never" />
+
+</menu>

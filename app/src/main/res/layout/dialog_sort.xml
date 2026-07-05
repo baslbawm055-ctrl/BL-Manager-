@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layoutDirection="rtl">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ترتيب حسب"
+        android:textSize="18sp"
+        android:textColor="@color/textColorPrimary"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_sort_by"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الاسم"
+            android:textColor="@color/textColorPrimary"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rb_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="الحجم"
+            android:textColor="@color/textColorPrimary" />
+
+        <RadioButton
+            android:id="@+id/rb_date"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="التاريخ"
+            android:textColor="@color/textColorPrimary" />
+
+        <RadioButton
+            android:id="@+id/rb_type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="النوع"
+            android:textColor="@color/textColorPrimary" />
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#D0D0D0"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="اتجاه الترتيب"
+        android:textSize="18sp"
+        android:textColor="@color/textColorPrimary"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <RadioGroup
+        android:id="@+id/rg_sort_order"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rb_asc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تصاعدي"
+            android:textColor="@color/textColorPrimary"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rb_desc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تنازلي"
+            android:textColor="@color/textColorPrimary" />
+    </RadioGroup>
+
+</LinearLayout>

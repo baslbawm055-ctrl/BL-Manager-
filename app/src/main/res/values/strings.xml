@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BL Manager</string>
+    <string name="title_home">الرئيسية</string>
+    <string name="title_bookmarks">الإشارات المرجعية</string>
+    <string name="title_projects">المشاريع</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="title_about">حول التطبيق</string>
+    <string name="title_favorites">المفضلة</string>
+</resources>

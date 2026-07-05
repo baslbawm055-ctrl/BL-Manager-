@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#2A5C82</color>
+    <color name="colorPrimaryDark">#1E4360</color>
+    <color name="colorAccent">#4AA3DF</color>
+
+    <color name="backgroundColor">#F5F7FA</color>
+    <color name="textColorPrimary">#2C3E50</color>
+    <color name="textColorSecondary">#7F8C8D</color>
+
+    <!-- Bottom Nav & Drawer Colors -->
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="iconTint">#7F8C8D</color>
+    <color name="iconTintSelected">#2A5C82</color>
+</resources>

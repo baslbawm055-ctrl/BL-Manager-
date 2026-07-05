@@ -1,0 +1,6 @@
+{
+  "name": "BL Manager",
+  "description": "A basic skeleton for a file manager inspired by MT Manager, utilizing only Java and XML Layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
